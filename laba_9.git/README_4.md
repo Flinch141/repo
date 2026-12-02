@@ -1,32 +1,53 @@
 ## 1 На первом шаге мы меняем файл sort.c находясь в ветке mybranch
-![edit_sort](laba_9.git/img2/01.png)
+![edit_sort](img2/01.png)
 ## Мы добавили функцию main() и вызвали саму функцию sort()
 ## 2 Мы выполнили diff для проверки изменений
 ![diff](laba_9.git/img2/1.png)
 ## Можно видеть все изменения которые произошли с файлом
 ## 3 Теперь попробуем diff --staaged
-![diff --staged](laba_9.git/img2/2.png)
+![diff --staged](img2/2.png)
 ## Терминал ничего не вывел, так произошло, потому что diff --staged сравнивает изменения между последним коммитом и тем что находится в index
 ## 4 Теперь добавим файл в index  
-![add_sort_diff_diff--staged](laba_9.git/img2/2.png)
+![add_sort_diff_diff--staged](img2/2.png)
 ## Сейчас мы видим обратную картину diff ничего не выдал, а diff --staged показал все изменения
 ## 5 Мы меняем файл sort.c а точнее изменяем длину массива и убираем оттуда значение 
-![edit_sort_diff_and_diff--staged](laba_9.git/img2/4.png)
+![edit_sort_diff_and_diff--staged](img2/4.png)
 ## Сейчас в терминале мы можем наблюдать новые изменения в обычном diff и предыдущий шаг изменений в diff --staged
 ## 6 Выполняем git status
-![status](laba_9.git/img2/5.png)
+![status](img2/5.png)
 ## Теперь мы видим 2 раза sort.c как и ожидалось, еще мы видим этот файл README_4.md но это, потому что я парельно его заполняю, не обращаем внимания
 ## 7 Мы выполнили restore --staged sort.c
-![restore_sort.c](laba_9.git/img2/6.png)
+![restore_sort.c](img2/6.png)
 ## Мы удалили файл sort.c из индекса и теперь статус показывает только один sort по прежнему не обращаем внимание на README_4.md
 ## 8 Добавляем в индекс последнюю версию файла sort.c и коммитим 
-![commit_Add_main](laba_9.git/img2/7.png)
+![commit_Add_main](img2/7.png)
 ## 9 Добавляем в функцию main() printf("Hello git"), проверим статус
-![add_printf](laba_9.git/img2/8.png)
+![add_printf](img2/8.png)
 ## Проверим файл sort.c с помощью команды cat видим что printf появился при проверке статуса видим sort на README_4.md не обращаем внимания
 ## 10 Выполняем команду restore и проверяем файл sort.c а также статус
-![restore_sort.c](laba_9.git/img2/9.png)
+![restore_sort.c](img2/9.png)
 ## Printf пропал в статусе sort.c нету
 ## 11 Пушим все что сделали, придется это сделать 2 раза 
-![push](laba_9.git/img2/10.png)
-
+![push](img2/10.png)
+## 12 Пуш появился на гитхабе
+## Ветки и ff-merge
+## 13 На первом шаге мы переключаемся на ветку main, проверяем статус а также создаем файл greeting.txt и коммитим 
+![create_greeting.txt](img3/11.png)
+## 14 Запишем в файл greeting.txt строку Hello и закомитим
+![hello](img3/12.png)
+## 15 Создадим и переключимся на ветку feature/uppercase запишем в файл greeting.txt строку Hello в верхнем регистре, а также сделаем коммит
+![feature/upprecase](img3/13.png)
+## 16 Проверяем на какой ветке находимся и смотрим лог(историю коммитов)
+![log_branch](img3/14.png)
+## 17 Переходим обртано в ветку main и смотрим различие файла greeting.txt на ветке main и ветке feature/uppercase
+![diff_main_feat](img3/15.png)
+## 18 Делаем слияние и проверяем командой cat файл greeting.txt
+![merge](img3/16.png)
+## Мы можем видеть что файл перевёлся в верний регистр, а также произошло слияние веток fast forward(быстрая перемотка)
+## 19 Здесь просто результат merge
+![res_merge_1](img3/17.png)
+## Кстати тут мы ещё удалили ветку feature/uppercase
+![res_merge_2](img3/18.png)
+## 20 Смотрим историю коммитов и проверяем статус 
+![log_status](img3/19.png)
+![log_status](img3/20.png)
