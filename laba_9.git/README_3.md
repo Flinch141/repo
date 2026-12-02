@@ -31,6 +31,6 @@
 ## 16 Добавим этот файл и директорию со скриншотами в индекс
 ![add_index](img/15AddInIndexDirAndReadme_3.png)
 ## 17 Пушим на гитхаб
-![Push_on_github](img/16PushOnGithub.png)
+![Push](img/PushOnGithub.png)
 ## 18 Проверим гитхаб и убедимся что всё удалось
 ## Правда теперь придется по новому пушить
